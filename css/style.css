@@ -14399,8 +14399,8 @@ table {
 }
 @media (min-width:47.99875em) {
   .slider-top-content__slider.swiper {
-    padding: 1.25rem;
-    margin: -1.25rem
+    padding: 1.1875rem;
+    margin: -1.1875rem
   }
   .slider-top-content__slide.swiper-slide-active {
     z-index: 1

@@ -9956,15 +9956,15 @@
                         },
                         768: {
                             slidesPerView: 2,
-                            spaceBetween: 12
+                            spaceBetween: 20
                         },
                         992: {
                             slidesPerView: 3,
-                            spaceBetween: 12
+                            spaceBetween: 20
                         },
                         1200: {
                             slidesPerView: 4,
-                            spaceBetween: 12
+                            spaceBetween: 20
                         },
                         1331: {
                             slidesPerView: 5,
